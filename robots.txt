@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abasiibiangakedopse-sketch.github.io/vulnart-x/sitemap.xml
