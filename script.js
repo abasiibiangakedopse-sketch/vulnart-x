@@ -13,13 +13,3 @@ navLinks?.querySelectorAll("a").forEach((link) => {
     navLinks.classList.remove("open");
   });
 });
-
-const form = document.querySelector("#contact-form");
-const formNote = document.querySelector("#form-note");
-
-form?.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const email = new FormData(form).get("email");
-  formNote.textContent = `Thanks — we'll follow up at ${email}.`;
-  form.reset();
-});
