@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Vulnart X owner dashboard preview with sample client and revenue charts." />
+    <title>Owner Dashboard Preview — Vulnart X</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%23192c27%22/><text x=%2232%22 y=%2245%22 text-anchor=%22middle%22 font-family=%22Georgia%22 font-size=%2240%22 fill=%22white%22>V</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="owners.css" />
+  </head>
+  <body class="owners-page">
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="Vulnart X home">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <span>Vulnart X</span>
+        </a>
+        <a class="button button-small" href="index.html">Back to website <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main class="container owner-main">
+      <div class="owner-heading">
+        <div>
+          <div class="eyebrow"><span></span> Founder &amp; CEO</div>
+          <h1>Owner dashboard<br /><em>preview.</em></h1>
+          <p>Business activity and revenue readings in one place.</p>
+        </div>
+        <div class="owner-period">DEMO VIEW <span>Sample data</span></div>
+      </div>
+
+      <aside class="demo-notice" role="note">
+        <strong>Preview only — not private or connected to real accounts.</strong>
+        These example figures are illustrative, not your actual earnings. This static website has no sign-in or protected storage. Do not enter or share sensitive financial information here.
+      </aside>
+
+      <section class="owner-metrics" aria-label="Sample business summary">
+        <article class="owner-metric"><span>Sample revenue</span><strong>$8,420</strong><small>Illustrative only</small></article>
+        <article class="owner-metric"><span>Sample clients</span><strong>4</strong><small>Placeholder accounts</small></article>
+        <article class="owner-metric"><span>Sample inquiries</span><strong>126</strong><small>Illustrative only</small></article>
+      </section>
+
+      <section class="chart-card client-chart">
+        <div class="chart-heading">
+          <div><span class="chart-kicker">CLIENT ACTIVITY · DEMO</span><h2>Sample revenue by client</h2></div>
+          <span class="chart-unit">USD · illustrative</span>
+        </div>
+        <div class="bar-chart" role="img" aria-label="Sample client revenue bar chart: Client A 2,800 dollars, Client B 2,150 dollars, Client C 1,920 dollars, Client D 1,550 dollars. All figures are illustrative.">
+          <div class="bar-column"><span>$2,800</span><i style="--bar-height: 100%"></i><small>Client A</small></div>
+          <div class="bar-column"><span>$2,150</span><i style="--bar-height: 77%"></i><small>Client B</small></div>
+          <div class="bar-column"><span>$1,920</span><i style="--bar-height: 69%"></i><small>Client C</small></div>
+          <div class="bar-column"><span>$1,550</span><i style="--bar-height: 55%"></i><small>Client D</small></div>
+        </div>
+        <p class="chart-footnote">Placeholder client labels and sample amounts. Replace with verified client records when connected to a private data source.</p>
+      </section>
+
+      <section class="chart-card candle-card">
+        <div class="chart-heading">
+          <div><span class="chart-kicker">OWNER VIEW · DEMO</span><h2>Sample revenue movement</h2></div>
+          <span class="chart-unit">Candlesticks · USD</span>
+        </div>
+        <div class="candle-chart-wrap">
+          <svg class="candle-chart" viewBox="0 0 760 280" role="img" aria-labelledby="candle-title candle-desc">
+            <title id="candle-title">Illustrative owner revenue candlestick chart</title>
+            <desc id="candle-desc">Seven sample weekly revenue candles, with opening and closing values shown in the sample readings below. Not real business data.</desc>
+            <g class="chart-grid">
+              <path d="M52 28H744 M52 82H744 M52 136H744 M52 190H744 M52 244H744" />
+              <text x="4" y="32">$3k</text><text x="4" y="86">$2.5k</text><text x="4" y="140">$2k</text><text x="4" y="194">$1.5k</text><text x="4" y="248">$1k</text>
+            </g>
+            <g class="candles">
+              <g class="candle up"><title>Week 1: open $1,400, high $1,850, low $1,250, close $1,700</title><path d="M112 152V217" /><rect x="101" y="168" width="22" height="33" /></g>
+              <g class="candle up"><title>Week 2: open $1,700, high $2,100, low $1,550, close $1,950</title><path d="M207 125V185" /><rect x="196" y="141" width="22" height="27" /></g>
+              <g class="candle down"><title>Week 3: open $1,950, high $2,200, low $1,650, close $1,800</title><path d="M302 114V174" /><rect x="291" y="141" width="22" height="17" /></g>
+              <g class="candle up"><title>Week 4: open $1,800, high $2,450, low $1,720, close $2,250</title><path d="M397 87V166" /><rect x="386" y="109" width="22" height="49" /></g>
+              <g class="candle up"><title>Week 5: open $2,250, high $2,700, low $2,050, close $2,500</title><path d="M492 60V131" /><rect x="481" y="82" width="22" height="27" /></g>
+              <g class="candle down"><title>Week 6: open $2,500, high $2,820, low $2,250, close $2,350</title><path d="M587 47V109" /><rect x="576" y="82" width="22" height="17" /></g>
+              <g class="candle up"><title>Week 7: open $2,350, high $2,950, low $2,200, close $2,750</title><path d="M682 33V114" /><rect x="671" y="55" width="22" height="44" /></g>
+            </g>
+            <g class="chart-dates"><text x="112" y="270">Wk 1</text><text x="207" y="270">Wk 2</text><text x="302" y="270">Wk 3</text><text x="397" y="270">Wk 4</text><text x="492" y="270">Wk 5</text><text x="587" y="270">Wk 6</text><text x="682" y="270">Wk 7</text></g>
+          </svg>
+        </div>
+        <div class="candle-legend"><span><i class="legend-up"></i> Close above open</span><span><i class="legend-down"></i> Close below open</span></div>
+        <div class="readings">
+          <h3>Sample readings <span>Illustrative USD</span></h3>
+          <div class="reading-row reading-labels"><span>Week</span><span>Open</span><span>High</span><span>Low</span><span>Close</span></div>
+          <div class="reading-row"><span>1</span><span>$1,400</span><span>$1,850</span><span>$1,250</span><span>$1,700</span></div>
+          <div class="reading-row"><span>2</span><span>$1,700</span><span>$2,100</span><span>$1,550</span><span>$1,950</span></div>
+          <div class="reading-row"><span>3</span><span>$1,950</span><span>$2,200</span><span>$1,650</span><span>$1,800</span></div>
+          <div class="reading-row"><span>4</span><span>$1,800</span><span>$2,450</span><span>$1,720</span><span>$2,250</span></div>
+          <div class="reading-row"><span>5</span><span>$2,250</span><span>$2,700</span><span>$2,050</span><span>$2,500</span></div>
+          <div class="reading-row"><span>6</span><span>$2,500</span><span>$2,820</span><span>$2,250</span><span>$2,350</span></div>
+          <div class="reading-row"><span>7</span><span>$2,350</span><span>$2,950</span><span>$2,200</span><span>$2,750</span></div>
+        </div>
+        <p class="chart-footnote">All chart values are made-up examples for layout preview. Connect a secure private backend before using real owner or client financial data.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-row">
+        <a class="brand" href="index.html"><span class="brand-mark">V</span><span>Vulnart X</span></a>
+        <p>AI automation for businesses and independent teams.</p>
+        <span>Dashboard preview · © 2026</span>
+      </div>
+    </footer>
+  </body>
+</html>
