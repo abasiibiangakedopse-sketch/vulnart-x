@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vulnart-x-owner-dashboard",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vulnart-x-owner-dashboard",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "OWNER_GITHUB_EMAIL": "abasiibiangakedopse@gmail.com",
+    "SESSION_TTL_SECONDS": "43200"
+  }
+}

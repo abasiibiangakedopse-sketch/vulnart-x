@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Owner Dashboard — Vulnart X</title>
+    <link rel="stylesheet" href="/dashboard.css" />
+    <script src="/dashboard.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Vulnart X dashboard">
+        <span class="brand-mark">V</span>
+        <span>Vulnart X</span>
+      </a>
+      <button class="button button-quiet" id="logout" type="button">Sign out</button>
+    </header>
+    <main class="dashboard">
+      <div class="page-heading">
+        <div>
+          <div class="eyebrow">Founder &amp; CEO · Stripe account</div>
+          <h1>Owner dashboard</h1>
+          <p>Private net earnings and client activity from your Stripe account.</p>
+        </div>
+        <label class="range-control">
+          <span>Period</span>
+          <select id="range" aria-label="Earnings period">
+            <option value="30">Last 30 days</option>
+            <option value="90" selected>Last 90 days</option>
+          </select>
+        </label>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite">Loading your Stripe data…</div>
+      <section id="report" class="report" hidden>
+        <div class="summary-row">
+          <article class="summary-card">
+            <span>Net earnings</span>
+            <strong id="net-total">—</strong>
+            <small>After Stripe fees, refunds, and disputes</small>
+          </article>
+          <article class="summary-card">
+            <span>Reporting period</span>
+            <strong id="period-label">—</strong>
+            <small id="updated-at">—</small>
+          </article>
+        </div>
+        <article class="panel">
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">Owner view</span>
+              <h2>Net earnings movement</h2>
+            </div>
+            <label class="currency-control">
+              <span>Currency</span>
+              <select id="currency" aria-label="Chart currency"></select>
+            </label>
+          </div>
+          <p class="chart-description">Weekly candlesticks show cumulative net balance movement. A candle’s open, high, low, and close are shown in the readings below.</p>
+          <div id="candle-chart" class="chart-scroll"></div>
+          <div class="legend"><span><i class="legend-up"></i> Close above open</span><span><i class="legend-down"></i> Close below open</span></div>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Week starting</th><th>Open</th><th>High</th><th>Low</th><th>Close</th></tr></thead>
+              <tbody id="readings"></tbody>
+            </table>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading">
+            <div><span class="eyebrow">Client activity</span><h2>Payments by client</h2></div>
+          </div>
+          <p class="chart-description">Successful payments less refunds, before Stripe fees. Only customers linked to Stripe charges are shown.</p>
+          <div id="client-chart" class="bar-chart"></div>
+          <p id="no-clients" class="empty-state" hidden>No linked customer payments for this period and currency.</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
